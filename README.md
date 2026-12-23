@@ -1,4 +1,6 @@
 # Portefairy
+
+[![License](https://img.shields.io/github/license/barrynauta/portefairy)](LICENSE) ![Python](https://img.shields.io/badge/Python-3-3776AB?logo=python&logoColor=white)
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/barrynauta/portefairy/blob/main/portefairy.ipynb)
 
 A small pet project that I use to learn coding using dataframes, data visualisation
